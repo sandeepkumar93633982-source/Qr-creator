@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; style-src 'unsafe-inline'">
+  <title>QR Creator</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 15px "Segoe UI", sans-serif; margin: 24px; display: grid; gap: 12px; }
+    textarea, button, a { font: inherit; padding: 8px; }
+    img { width: 100%; max-width: 360px; justify-self: center; }
+  </style>
+</head>
+<body>
+  <h1>QR Creator</h1>
+  <label for="text">Text or link</label>
+  <textarea id="text" rows="4"></textarea>
+  <button id="go">Create QR code</button>
+  <p id="status" role="status"></p>
+  <img id="image" alt="QR code" hidden>
+  <a id="save" download="qr-code.png" hidden>Save PNG</a>
+  <script src="app.js"></script>
+</body>
+</html>
