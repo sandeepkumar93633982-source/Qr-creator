@@ -1,0 +1,23 @@
+{
+  "name": "qr-creator",
+  "productName": "QR Creator",
+  "version": "1.0.0",
+  "description": "Offline QR code maker for Windows",
+  "author": "Your Name",
+  "main": "main.js",
+  "private": true,
+  "scripts": { "start": "electron .", "dist": "electron-builder --win appx" },
+  "dependencies": { "qrcode": "1.5.4" },
+  "devDependencies": { "electron": "^38.0.0", "electron-builder": "^26.0.0" },
+  "build": {
+    "appId": "com.yourname.qrcreator",
+    "files": ["main.js", "preload.js", "src/**/*"],
+    "win": { "target": "appx" },
+    "appx": {
+      "identityName": "REPLACE.QRCreator",
+      "publisher": "CN=REPLACE-FROM-PARTNER-CENTER",
+      "publisherDisplayName": "Your Name",
+      "applicationId": "QRCreator"
+    }
+  }
+}
